@@ -1,6 +1,6 @@
 # Write-Up : Pwnify
 
-**Plateforme :** HackerDNA https://hackerdna.com/fr/labs/pwnify
+**Plateforme :** HackerDNA https://hackerdna.com/labs/pwnify-web-app-penetration-testing
 
 **Catégorie :** Web Application Security – Command Injection – Credential Attacks – Linux Privilege Escalation
 
