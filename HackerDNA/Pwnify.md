@@ -1,6 +1,6 @@
 # Write-Up : Pwnify
 
-**Plateforme :** HackerDNA ([Pwnify](https://hackerdna.com/fr/labs/pwnify))
+**Plateforme :** HackerDNA https://hackerdna.com/fr/labs/pwnify
 
 **Catégorie :** Web Application Security – Command Injection – Credential Attacks – Linux Privilege Escalation
 
